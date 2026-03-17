@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CodeWear.Api/CodeWear.Api.csproj" />
+    <Project Path="src/CodeWear.Application/CodeWear.Application.csproj" />
+    <Project Path="src/CodeWear.Domain/CodeWear.Domain.csproj" />
+    <Project Path="src/CodeWear.Infrastructure/CodeWear.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CodeWear.IntegrationTests/CodeWear.IntegrationTests.csproj" />
+    <Project Path="tests/CodeWear.UnitTests/CodeWear.UnitTests.csproj" />
+  </Folder>
+</Solution>
