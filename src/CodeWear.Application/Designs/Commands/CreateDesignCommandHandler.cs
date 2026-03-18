@@ -5,9 +5,9 @@ using CodeWear.Domain.Interfaces;
 namespace CodeWear.Application.Designs.Commands;
 public class CreateDesignCommandHandler : IRequestHandler<CreateDesignCommand, int>
 {
-    private readonly IDesignRepossitory _designRepossitory;
+    private readonly IDesignRepository _designRepossitory;
 
-    public CreateDesignCommandHandler(IDesignRepossitory designRepossitory)
+    public CreateDesignCommandHandler(IDesignRepository designRepossitory)
     {
         _designRepossitory = designRepossitory;
     }
