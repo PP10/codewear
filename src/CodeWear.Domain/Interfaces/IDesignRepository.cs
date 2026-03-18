@@ -1,7 +1,7 @@
 using CodeWear.Domain.Entities;
 
 namespace CodeWear.Domain.Interfaces;
-public interface IDesignRepossitory
+public interface IDesignRepository
 {
     Task AddAsync(Design design);
     Task<Design?> GetByIdAsync(int id);
